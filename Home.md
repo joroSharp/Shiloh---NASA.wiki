@@ -34,9 +34,9 @@ We have designed an **_interpreter_** in which the identification of the **_feel
 
 ![](https://github.com/joroSharp/Shiloh---NASA/blob/master/3.-%20Idea/Analisis.png)
 
-Mother -> Family
-My -> Possessive
-Hunger -> Problem
+* Mother -> Family
+* My -> Possessive
+* Hunger -> Problem
 
 ![](https://github.com/joroSharp/Shiloh---NASA/blob/master/3.-%20Idea/Shiloh.png)
 
