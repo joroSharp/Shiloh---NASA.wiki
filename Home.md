@@ -52,6 +52,7 @@ Synchronous:
 5. Continue the conversation with the person offering closeness.
 
 Asynchronous:
+
 6. After analyzing the current situation, once you interpret the resolution of the problem, it will be uploaded to the Internet for other users.
 7. Periodically, new situations will be downloaded as well as the update of the best solutions.
 
