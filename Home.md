@@ -32,13 +32,13 @@ We have designed an **_interpreter_** in which the identification of the **_feel
 
 **_My mother_** was **_hungry_** but did not know what to eat.
 
-
+![](https://github.com/joroSharp/Shiloh---NASA/blob/master/3.-%20Idea/Analisis.png)
 
 Mother -> Family
 My -> Possessive
 Hunger -> Problem
 
-![image.png](/.attachments/image-a2419e61-cc6a-4bec-bdb1-69b3bfa09892.png)
+![](https://github.com/joroSharp/Shiloh---NASA/blob/master/3.-%20Idea/Shiloh.png)
 
 **_Shiloh_** **_identifies_** that it is similar to a **_problem_** from the **_past_** of a **_family member_**. It saves the information and returns a solution for a similar future case.
 
