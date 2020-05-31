@@ -102,5 +102,5 @@ https://www.nasa.gov/johnson/HWHAP/hazard-2-isolation
 https://www.nasa.gov/johnson/HWHAP/hazard-3-distance
 https://blogs.nasa.gov/icebridge/2010/05/10/post_1273379254252/
 
-**_ETIQUETAS HASTAG_**
+**_HASTAG_**
 #Shiloh #Isolation #AloneTogether #NeverAlone #CovidOut #AIgether #NasaChallenge #spaceappschallenge #spaceapps #StayAtHome #QuédateEnCasa #Bot #IA #ArtificialIntelligence
